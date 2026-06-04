@@ -1,0 +1,116 @@
+/* Verdant pastel design tokens — light (default) + dark overrides.
+   These drive Ionic components; Tailwind mirrors the same hex values. */
+
+:root {
+  /* Brand / primary — soft emerald */
+  --ion-color-primary: #6cc08b;
+  --ion-color-primary-rgb: 108, 192, 139;
+  --ion-color-primary-contrast: #0b2f1c;
+  --ion-color-primary-contrast-rgb: 11, 47, 28;
+  --ion-color-primary-shade: #5fa97a;
+  --ion-color-primary-tint: #7bc897;
+
+  /* Secondary — mint */
+  --ion-color-secondary: #a7d7c5;
+  --ion-color-secondary-rgb: 167, 215, 197;
+  --ion-color-secondary-contrast: #0b2f1c;
+  --ion-color-secondary-contrast-rgb: 11, 47, 28;
+  --ion-color-secondary-shade: #93bdad;
+  --ion-color-secondary-tint: #b0dbcb;
+
+  /* Warning — warm sand */
+  --ion-color-warning: #f6d7a7;
+  --ion-color-warning-rgb: 246, 215, 167;
+  --ion-color-warning-contrast: #5a4413;
+  --ion-color-warning-contrast-rgb: 90, 68, 19;
+  --ion-color-warning-shade: #d8bd93;
+  --ion-color-warning-tint: #f7dbb0;
+
+  /* AI accent — lilac */
+  --ion-color-ai: #c9b6f2;
+  --ion-color-ai-rgb: 201, 182, 242;
+  --ion-color-ai-contrast: #2c1d52;
+  --ion-color-ai-contrast-rgb: 44, 29, 82;
+  --ion-color-ai-shade: #b1a0d5;
+  --ion-color-ai-tint: #cebdf3;
+
+  /* Light variant used for micro-badges */
+  --ion-color-light: #eef3ef;
+  --ion-color-light-rgb: 238, 243, 239;
+  --ion-color-light-contrast: #1a211c;
+  --ion-color-light-contrast-rgb: 26, 33, 28;
+  --ion-color-light-shade: #d1d6d2;
+  --ion-color-light-tint: #f0f4f1;
+
+  /* Surfaces */
+  --ion-background-color: #fbfdfb;
+  --ion-background-color-rgb: 251, 253, 251;
+  --ion-text-color: #1a211c;
+  --ion-text-color-rgb: 26, 33, 28;
+  --ion-card-background: #ffffff;
+  --ion-toolbar-background: #fbfdfb;
+  --ion-item-background: #ffffff;
+
+  --verdant-surface: #f7faf7;
+  --verdant-border: #e3ebe5;
+  --verdant-muted: #6b7d70;
+}
+
+.dark {
+  --ion-color-primary: #4fa378;
+  --ion-color-primary-rgb: 79, 163, 120;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #468f6a;
+  --ion-color-primary-tint: #61ac86;
+
+  --ion-color-secondary: #5e8f7e;
+  --ion-color-secondary-rgb: 94, 143, 126;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #537e6f;
+  --ion-color-secondary-tint: #6e9a8b;
+
+  --ion-color-warning: #c9a867;
+  --ion-color-warning-rgb: 201, 168, 103;
+  --ion-color-warning-contrast: #1a211c;
+  --ion-color-warning-contrast-rgb: 26, 33, 28;
+  --ion-color-warning-shade: #b1945b;
+  --ion-color-warning-tint: #ceb176;
+
+  --ion-color-ai: #9c86d9;
+  --ion-color-ai-rgb: 156, 134, 217;
+  --ion-color-ai-contrast: #ffffff;
+  --ion-color-ai-contrast-rgb: 255, 255, 255;
+  --ion-color-ai-shade: #8976bf;
+  --ion-color-ai-tint: #a692dd;
+
+  --ion-color-light: #232b25;
+  --ion-color-light-rgb: 35, 43, 37;
+  --ion-color-light-contrast: #f7faf7;
+  --ion-color-light-contrast-rgb: 247, 250, 247;
+  --ion-color-light-shade: #1f2621;
+  --ion-color-light-tint: #39403b;
+
+  --ion-background-color: #121712;
+  --ion-background-color-rgb: 18, 23, 18;
+  --ion-text-color: #e7efe9;
+  --ion-text-color-rgb: 231, 239, 233;
+  --ion-card-background: #1a211c;
+  --ion-toolbar-background: #121712;
+  --ion-item-background: #1a211c;
+
+  --verdant-surface: #1a211c;
+  --verdant-border: #2a332c;
+  --verdant-muted: #9bb0a2;
+}
+
+/* Custom Ionic color registration for the AI accent */
+.ion-color-ai {
+  --ion-color-base: var(--ion-color-ai);
+  --ion-color-base-rgb: var(--ion-color-ai-rgb);
+  --ion-color-contrast: var(--ion-color-ai-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-ai-contrast-rgb);
+  --ion-color-shade: var(--ion-color-ai-shade);
+  --ion-color-tint: var(--ion-color-ai-tint);
+}

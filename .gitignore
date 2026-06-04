@@ -1,0 +1,25 @@
+# Dependencies & build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Capacitor native projects (generated)
+frontend/ios/
+frontend/android/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.local
+
+# Logs
+*.log
+npm-debug.log*
