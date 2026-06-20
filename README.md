@@ -1,4 +1,4 @@
-# Verdant
+# Verdant_app
 
 Smart garden management — map growing spaces, track plants, connect with local gardeners, and source supplies.
 
